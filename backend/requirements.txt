@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-multipart
+pdfplumber
+python-docx
+langchain
+langchain-google-genai
+faiss-cpu
+sentence-transformers>=2.2.0
+transformers>=4.30.0
+numpy
+python-dotenv
+pydantic
+pydantic-settings
